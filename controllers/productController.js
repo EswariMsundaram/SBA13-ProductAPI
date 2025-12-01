@@ -1,5 +1,5 @@
  
- const Product=require('../models/Product')
+ const Product=require('../models/Product.js')
 
 //create Product
 const createProduct=async(req,res)=>{

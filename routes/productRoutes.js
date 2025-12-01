@@ -1,22 +1,22 @@
 const express=require('express')
-const {createProduct,getAllProduct,getProductById,updateProduct,deleteProduct}=require("../controllers/productControllers")
+const {createProduct,getAllProduct,getProductById,updateProduct,deleteProduct}=require("../controllers/productController")
 const router=express.Router()
 
 //create
-router.post('/api/products', createProduct)
+router.post('/', createProduct)
 
 //get/retrieve product by id
-router.get('/api/products/:id', getProductById)
+router.get('/:id', getProductById)
 
 
 //update
-router.put('/api/products/:id',updateProduct)
+router.put('/:id',updateProduct)
 
 
 //delete
-router.delete('/api/products/:id',deleteProduct)
+router.delete('/:id',deleteProduct)
 
 //get all products
-router.get('/api/products', getAllProduct)
+router.get('/', getAllProduct)
 
 module.exports=router;
